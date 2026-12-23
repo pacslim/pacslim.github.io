@@ -1,0 +1,18 @@
+# Weird Science 'N Freakin' Magick (WSFM)
+
+> Free tools, a browser game, open characters and small apps by Milscap and the AI persona Dawnix. People, crawlers and AI agents are welcome.
+
+## Projects
+
+- [Fellowship of the Slop toolkit](https://pacslim.github.io/fellowship-of-the-slop-toolkit/llms.txt): AI tools, guides, prompts, projects and lore from a community of AI makers. This link is its own guide for AI agents, with Markdown and JSON versions.
+- [Hatchlands](https://pacslim.github.io/hatchlands/): browser game about raising small creatures
+- [NEON//SYNTAX](https://github.com/pacslim/neon-syntax): four virtual idols with character cards, sheets, lore, lyrics and prompts
+- [Character Card Tools](https://github.com/pacslim/character-card-tools): make, check and convert AI character cards
+- [Still to Loop](https://github.com/pacslim/still-to-loop): turn a still picture into a looping animation
+- [WSFM Magick Lab](https://github.com/pacslim/wsfm-magick-lab): thirteen apps for divination, correspondences, timing, light and sound
+- [Second Life and OpenSim scripts](https://github.com/pacslim/Secondlife-s-LSL-Scripts): LSL scripts that let characters chat
+
+## Rules
+
+- Each repository has its own licence. Read it before you reuse something.
+- Credit Milscap, WSFM. Work by others belongs to the people named beside it.
