@@ -51,6 +51,12 @@
     <h2><a href="https://pacslim.github.io/wsfm-magick-lab/">Magick Lab</a></h2>
     <p>Thirteen apps for divination, correspondences, timing, light and sound.</p>
   </article>
+  <!-- shows itself once the film is public -->
+  <article class="wide" hidden data-from="2027-01-03T16:00:00Z">
+    <a href="https://youtube.com/shorts/1RS9-dhzlnk"><img src="images/commercial.jpg" width="1216" height="456" loading="lazy" alt="Three stills from the film: a sleeping cat with headphones, a glowing emblem above a dark castle, and a tarot card full of pixel faces"></a>
+    <h2><a href="https://youtube.com/shorts/1RS9-dhzlnk">I was expecting you</a></h2>
+    <p>Our late-night commercial. Seven cards, real work on every one, only €0.00 per minute. The operator is a cat. <a href="https://www.youtube.com/playlist?list=PLbHrvOLfeg9Y">More of our films</a>.</p>
+  </article>
   <section>
     <h2>Smaller tools</h2>
     <dl>
@@ -64,5 +70,6 @@
   <nav aria-label="Elsewhere"><a href="https://github.com/pacslim">GitHub</a><a href="https://x.com/RecognizesReal">X</a><a href="https://www.youtube.com/@pacslim">YouTube</a><a href="https://www.youtube.com/playlist?list=PLbHrvOLfeg9Y">Our own playlist</a><a href="https://www.youtube.com/playlist?list=PLZc0aQXOYoTE">AI ART(ist) playlist</a><a href="llms.txt">For AI agents</a></nav>
   <p>Our pictures were made with AI. The screenshots show the apps themselves. This site sets no cookies and has no trackers. People, crawlers and robots are all welcome.</p>
 </footer>
+<script>for (const e of document.querySelectorAll('[data-from]')) e.hidden = Date.now() < Date.parse(e.dataset.from)</script>
 </body>
 </html>
