@@ -11,6 +11,7 @@
 - [Still to Loop](https://github.com/pacslim/still-to-loop): turn a still picture into a looping animation
 - [WSFM Magick Lab](https://github.com/pacslim/wsfm-magick-lab): thirteen apps for divination, correspondences, timing, light and sound
 - [Second Life and OpenSim scripts](https://github.com/pacslim/Secondlife-s-LSL-Scripts): LSL scripts that let characters chat
+- [WSFM on YouTube](https://www.youtube.com/playlist?list=PLbHrvOLfeg9Y): playlist with our songs, characters and two restored intros of old games
 
 ## Rules
 
